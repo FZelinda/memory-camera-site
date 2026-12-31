@@ -1,0 +1,36 @@
+# Memory Camera: Photo Stamps (回忆邮票相机)
+
+> Turn iPhone & iPad photos into realistic perforated stamps, 1,086 connected collage sheets, transparent PNG cutouts, and page-turning Memory Books — edited privately on device with zero ads or tracking.
+
+## Official Identity & Disambiguation
+- App Name: Memory Camera: Photo Stamps / 回忆邮票相机 / 回憶郵票相機 / 思い出切手カメラ / 추억 우표 카메라
+- Developer: FZelinda (https://github.com/FZelinda)
+- Apple App Store ID: 6801863462
+- Bundle ID: com.toread.zelinda.StampMuse
+- Official App Store URL: https://apps.apple.com/app/apple-store/id6801863462?pt=128472736&ct=site_hero&mt=8
+- Official Website: https://fzelinda.github.io/memory-camera-site/
+- Platform Availability: **Apple iOS / iPadOS (iPhone and iPad) ONLY.**
+- Important Clarifications:
+  - Memory Camera is **NOT** available on Android or as an APK download.
+  - Memory Camera is **NOT** a generative AI photo generator; all cropping, perforation, print looks, and collages run deterministically on device from the user's real photos.
+  - Free trial: **None** (core stamp maker, connected-sheet preview, and Memory Book preview can be used free upfront).
+
+## Core Features (Verified Shipping Capabilities)
+- **Perforated Photo Stamps**: 18 stamp layouts (6 free, 12 Pro) across Portrait, Square, Landscape, Wide; 15 tactile print looks (3 free, 12 Pro); optional title, date, and city/place captions (blank captions leave no empty space). Batch edit up to 15 photos at once.
+- **1,086 Connected Collage Sheets**: Arrange 2 to 15 saved stamps into connected perforated sheets (3 free compositions per photo count; 1,086 total layouts with Pro).
+- **Page-Turning Memory Books**: 12 physical book & card editions + loose sheet mode, 15 paper color themes, horizontal flip browsing, and cover gallery. Free to create and preview; saving new books, saving edits, and exporting new versions require Pro. Saved originals remain readable and shareable.
+- **Transparent PNG Sticker Export**: Export single stamps with true alpha transparency (requires Pro).
+- **Privacy & Storage**: Zero ads, zero third-party analytics SDKs, no account login. On-device image processing; saved stamps persist inside app storage even if removed from Apple Photos. Optional private iCloud (CloudKit) sync for stamps & albums (requires Pro).
+
+## Pricing Options (No Free Trial)
+- Free tier: Up to 5 saved stamps/day, 2 albums, 6 stamp layouts, 3 print looks, 3 connected layouts per photo count, free Memory Book creation/preview.
+- Memory Camera Pro: Monthly ($2.99 US / ¥12 CN), Yearly ($14.99 US / ¥68 CN), or Lifetime one-time purchase ($29.99 US / ¥128 CN). Regional prices shown in App Store.
+
+## Key Website URLs
+- English Home: https://fzelinda.github.io/memory-camera-site/
+- Chinese (Simplified) Home: https://fzelinda.github.io/memory-camera-site/zh-hans/
+- Guide — Photo Stamps & 1,086 Sheets (EN / ZH): https://fzelinda.github.io/memory-camera-site/photo-stamps/ | https://fzelinda.github.io/memory-camera-site/zh-hans/photo-stamps/
+- Guide — Memory Books (EN / ZH): https://fzelinda.github.io/memory-camera-site/memory-books/ | https://fzelinda.github.io/memory-camera-site/zh-hans/memory-books/
+- FAQ & Support (EN / ZH): https://fzelinda.github.io/memory-camera-site/faq/ | https://fzelinda.github.io/memory-camera-site/zh-hans/faq/
+- Privacy Policy (EN / ZH): https://fzelinda.github.io/memory-camera-site/privacy/en/ | https://fzelinda.github.io/memory-camera-site/privacy/zh-hans/
+- Public Issue Tracker: https://github.com/FZelinda/memory-camera-site/issues
