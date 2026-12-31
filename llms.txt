@@ -3,7 +3,7 @@
 > Turn iPhone & iPad photos into realistic perforated stamps, 1,086 connected collage sheets, transparent PNG cutouts, and page-turning Memory Books — edited privately on device with zero ads or tracking.
 
 ## Official Identity & Disambiguation
-- App Name: Memory Camera: Photo Stamps / 回忆邮票相机 / 回憶郵票相機 / 思い出切手カメラ / 추억 우표 카메라
+- App Name: Memory Camera: Photo Stamps / 回忆邮票相机 / 回憶郵票相機 / 思い出切手カメラ / 추억 우표 카메라 / Fotomarken-Kamera / Caméra Timbre / Cámara Sello
 - Developer: FZelinda (https://github.com/FZelinda)
 - Apple App Store ID: 6801863462
 - Bundle ID: com.toread.zelinda.StampMuse
@@ -28,9 +28,10 @@
 
 ## Key Website URLs
 - English Home: https://fzelinda.github.io/memory-camera-site/
-- Chinese (Simplified) Home: https://fzelinda.github.io/memory-camera-site/zh-hans/
-- Guide — Photo Stamps & 1,086 Sheets (EN / ZH): https://fzelinda.github.io/memory-camera-site/photo-stamps/ | https://fzelinda.github.io/memory-camera-site/zh-hans/photo-stamps/
-- Guide — Memory Books (EN / ZH): https://fzelinda.github.io/memory-camera-site/memory-books/ | https://fzelinda.github.io/memory-camera-site/zh-hans/memory-books/
-- FAQ & Support (EN / ZH): https://fzelinda.github.io/memory-camera-site/faq/ | https://fzelinda.github.io/memory-camera-site/zh-hans/faq/
+- Chinese (Simplified) Home: https://fzelinda.github.io/memory-camera-site/zh-hans.html
+- Localized Homes: https://fzelinda.github.io/memory-camera-site/zh-hant.html | https://fzelinda.github.io/memory-camera-site/ja.html | https://fzelinda.github.io/memory-camera-site/ko.html | https://fzelinda.github.io/memory-camera-site/de.html | https://fzelinda.github.io/memory-camera-site/fr.html | https://fzelinda.github.io/memory-camera-site/es.html
+- Guide — Photo Stamps & 1,086 Sheets (EN / ZH): https://fzelinda.github.io/memory-camera-site/photo-stamps.html | https://fzelinda.github.io/memory-camera-site/zh-photo-stamps.html
+- Guide — Memory Books (EN / ZH): https://fzelinda.github.io/memory-camera-site/memory-books.html | https://fzelinda.github.io/memory-camera-site/zh-memory-books.html
+- FAQ & Support (EN / ZH): https://fzelinda.github.io/memory-camera-site/faq.html | https://fzelinda.github.io/memory-camera-site/zh-faq.html
 - Privacy Policy (EN / ZH): https://fzelinda.github.io/memory-camera-site/privacy/en/ | https://fzelinda.github.io/memory-camera-site/privacy/zh-hans/
 - Public Issue Tracker: https://github.com/FZelinda/memory-camera-site/issues
